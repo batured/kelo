@@ -1,0 +1,12 @@
+{
+  "name": "Kelo Jobs",
+  "short_name": "KeloJobs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0e7c86",
+  "description": "Modern job portal for employers and job seekers.",
+  "icons": [
+    { "src": "/assets/img/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

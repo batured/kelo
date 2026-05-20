@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /employer
+Disallow: /jobseeker
+Disallow: /install
+Disallow: /uploads
+Sitemap: http://localhost:8000/sitemap.xml
